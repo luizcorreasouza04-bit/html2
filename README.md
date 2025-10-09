@@ -1,1 +1,4 @@
-# html2
+body {
+    color: white;
+    background: black;
+}
